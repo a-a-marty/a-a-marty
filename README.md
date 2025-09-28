@@ -1,16 +1,45 @@
-## Hi there 👋
+## Привет! 👋
 
-<!--
-**a-a-marty/a-a-marty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Art Mart
 
-Here are some ideas to get you started:
+Эксперт по управлению инженерными данными и внедрению MDM-систем  
+MDM/PLM Consultant, Data Classification Expert
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## О себе (RU)
+
+Я специализируюсь на систематизации инженерных данных, построении и внедрении корпоративных MDM/PLM-решений, а также разработке классификаторов оборудования.  
+Моя цель — создание устойчивых информационных систем, которые повышают качество данных, сокращают затраты и ускоряют процессы проектирования и эксплуатации.
+
+### Ключевые направления:
+- Внедрение MDM-системы для BIM-проектов  
+- Разработка классификатора оборудования  
+- Автоматизация и оптимизация процессов через унификацию и управление данными  
+
+---
+
+## About Me (EN)
+
+I specialize in engineering data management, implementation of corporate MDM/PLM solutions, and development of equipment classification systems.  
+My goal is to build robust information systems that improve data quality, reduce costs, and accelerate design and operation processes.
+
+### Key Areas:
+- Implementation of MDM system for BIM projects  
+- Development of equipment classifier  
+- Process automation and optimization through data unification and governance  
+
+---
+
+## Компетенции / Competencies
+
+- BIM, PLM  
+- Master Data Management (MDM)  
+- Equipment classification and standardization  
+- Engineering data governance  
+- Process automation & optimization  
+
+---
+
+*(Файл будет дополняться новыми проектами и примерами работ.)*  
+
